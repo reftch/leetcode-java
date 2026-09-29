@@ -1,7 +1,7 @@
 package com.reftch.leetcode.solutions;
 
 /**
- * LeetCode 9. Palindrome Number
+ * LeetCode 0009. Palindrome Number
  *
  * Given an integer x, return true if x is a palindrome, and false otherwise.
  *
@@ -22,7 +22,7 @@ package com.reftch.leetcode.solutions;
  * Explanation: Reads 01 from right to left. Therefore it is not a
  * palindrome.
  */
-public final class PalindromeNumberSolution {
+public final class S0009_PalindromeNumber {
 
     public boolean isPalindrome(int x) {
         // Single digit numbers (0-9) are always palindromes

@@ -6,11 +6,11 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 /**
- * Tests for LeetCode PalindromeNumberSolution.
+ * Tests for LeetCode 0009. Palindrome Number.
  */
-class PalindromeNumberSolutionTest {
+class S0009_PalindromeNumberTest {
 
-    private final PalindromeNumberSolution solution = new PalindromeNumberSolution();
+    private final S0009_PalindromeNumber solution = new S0009_PalindromeNumber();
 
     @Test
     @DisplayName("PalindromeNumber: TODO")

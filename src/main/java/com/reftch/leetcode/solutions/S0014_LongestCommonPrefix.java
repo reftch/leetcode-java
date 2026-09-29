@@ -1,11 +1,11 @@
 package com.reftch.leetcode.solutions;
 
 /**
- * LeetCode 14. Longest Common Prefix - TODO: implement.
+ * LeetCode 0014. Longest Common Prefix - TODO: implement.
  */
-public final class LongestCommonPrefixSolution {
+public final class S0014_LongestCommonPrefix {
 
-    private LongestCommonPrefixSolution() {}
+    private S0014_LongestCommonPrefix() {}
 
     public static String longestCommonPrefix(String[] strs) {
         // TODO: implement

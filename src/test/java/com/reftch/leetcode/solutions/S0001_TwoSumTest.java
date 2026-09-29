@@ -7,11 +7,11 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 /**
- * Tests LeetCode 1. Two Sum (instance method).
+ * Tests LeetCode 0001. Two Sum (instance method).
  */
-class TwoSumSolutionTest {
+class S0001_TwoSumTest {
 
-    private final TwoSumSolution solution = new TwoSumSolution();
+    private final S0001_TwoSum solution = new S0001_TwoSum();
 
     @Test
     @DisplayName("twoSum: basic case [2,7,11,15] target 9 -> [0,1]")

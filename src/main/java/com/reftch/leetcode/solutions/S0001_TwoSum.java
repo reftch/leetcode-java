@@ -3,7 +3,7 @@ package com.reftch.leetcode.solutions;
 import java.util.HashMap;
 
 /**
- * LeetCode 1. Two Sum
+ * LeetCode 0001. Two Sum
  *
  * You are given an array of integers nums and an integer target,
  * return indices of the two numbers such that they add up to target.
@@ -24,7 +24,7 @@ import java.util.HashMap;
  * Input: nums = [3,3], target = 6
  * Output: [0,1]
  */
-public final class TwoSumSolution {
+public final class S0001_TwoSum {
 
     public int[] twoSum(int[] nums, int target) {
         var map = new HashMap<Integer, Integer>();

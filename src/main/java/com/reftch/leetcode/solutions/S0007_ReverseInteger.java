@@ -1,11 +1,11 @@
 package com.reftch.leetcode.solutions;
 
 /**
- * LeetCode 7. Reverse Integer - TODO: implement.
+ * LeetCode 0007. Reverse Integer - TODO: implement.
  */
-public final class ReverseIntegerSolution {
+public final class S0007_ReverseInteger {
 
-    private ReverseIntegerSolution() {}
+    private S0007_ReverseInteger() {}
 
     public static int reverse(int x) {
         // TODO: implement

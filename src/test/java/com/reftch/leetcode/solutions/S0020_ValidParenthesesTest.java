@@ -6,11 +6,11 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 /**
- * Tests for LeetCode 20. Valid Parentheses (instance method).
+ * Tests for LeetCode 0020. Valid Parentheses (instance method).
  */
-class ValidParenthesesSolutionTest {
+class S0020_ValidParenthesesTest {
 
-    private final ValidParenthesesSolution solution = new ValidParenthesesSolution();
+    private final S0020_ValidParentheses solution = new S0020_ValidParentheses();
 
     @Test
     @DisplayName("isValid: simple pair \"()\" -> true")

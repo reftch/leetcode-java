@@ -7,10 +7,10 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 /**
- * Skeleton for LeetCode LongestCommonPrefixSolution.
+ * Skeleton for LeetCode 0014. Longest Common Prefix.
  * Fill in TODOs when solution is implemented.
  */
-class LongestCommonPrefixSolutionTest {
+class S0014_LongestCommonPrefixTest {
 
     @Test
     @DisplayName("LongestCommonPrefix: TODO")

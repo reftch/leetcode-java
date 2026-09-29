@@ -7,13 +7,13 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 /**
- * Skeleton for LeetCode ReverseIntegerSolution.
+ * Skeleton for LeetCode 0021. Merge Two Sorted Lists.
  * Fill in TODOs when solution is implemented.
  */
-class ReverseIntegerSolutionTest {
+class S0021_MergeTwoSortedListsTest {
 
     @Test
-    @DisplayName("ReverseInteger: TODO")
+    @DisplayName("MergeTwoSortedLists: TODO")
     void todo() {
         // TODO: implement
     }

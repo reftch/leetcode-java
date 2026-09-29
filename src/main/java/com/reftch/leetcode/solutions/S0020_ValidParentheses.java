@@ -3,7 +3,7 @@ package com.reftch.leetcode.solutions;
 import java.util.Stack;
 
 /**
- * LeetCode 20. Valid Parentheses
+ * LeetCode 0020. Valid Parentheses
  *
  * Given a string s containing just the characters '(', ')', '{', '}', '[' and
  * ']',
@@ -38,7 +38,7 @@ import java.util.Stack;
  * 1 <= s.length <= 10^4
  * s consists of parentheses only '()[]{}'.
  */
-public final class ValidParenthesesSolution {
+public final class S0020_ValidParentheses {
 
     public boolean isValid(String s) {
         var stack = new Stack<Character>();
@@ -55,11 +55,7 @@ public final class ValidParenthesesSolution {
                     stack.push('}');
                     break;
                 case ')', ']', '}':
-                    if (stack.isEmpty()) {
-                        return false;
-                    }
-                    var top = stack.pop();
-                    if (top != c) {
+                    if (stack.isEmpty() || stack.pop() != c) {
                         return false;
                     }
                     break;
