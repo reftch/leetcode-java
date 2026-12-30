@@ -36,6 +36,7 @@ public final class S0001_TwoSum {
             }
             map.put(nums[i], i);
         }
+        
         throw new IllegalArgumentException("No two sum solution");
     }
 }

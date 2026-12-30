@@ -29,8 +29,7 @@ public final class S0009_PalindromeNumber {
         if (x >= 0 && x < 10)
             return true;
 
-        // Negative numbers and numbers ending in 0 (except 0 itself) cannot be
-        // palindromes
+        // Negative numbers and numbers ending in 0 (except 0 itself) cannot be palindromes
         if (x < 0 || x % 10 == 0)
             return false;
 
